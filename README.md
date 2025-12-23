@@ -1,0 +1,1 @@
+# service-freezer-privacy-policy
